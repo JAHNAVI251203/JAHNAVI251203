@@ -6,10 +6,10 @@ Experienced in the MERN stack, designing RESTful APIs and building full-stack ap
 
 Recently, I’ve been exploring the use of AI tools in the development workflow and learning how AI can be integrated into modern web applications to improve productivity and build smarter solutions.
 
-Currently, I am focused on:
-• Data Structures & Algorithms
-• Backend development with Node.js
-• Cloud and DevOps fundamentals
+Currently, I am focused on:<br>
+• Data Structures & Algorithms<br>
+• Backend development with Node.js<br>
+• Cloud and DevOps fundamentals<br>
 • Exploring AI-assisted development and AI integrations in web applications
 
 Actively seeking opportunities where I can continue learning, build impactful software, and contribute to real-world engineering problems.
