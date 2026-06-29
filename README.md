@@ -1,30 +1,52 @@
-## Hi,I'm Jahnavi!
+# Hi, I'm Jahnavi 👋
 
-A Final-year engineering student aspiring to work as a Software Development Engineer(SDE).  Interested in building efficient, scalable software systems and understanding how real-world applications are designed, deployed, and maintained.
+Full Stack Developer building production-ready web applications with React, TypeScript, Node.js, PostgreSQL, and MongoDB.
 
-Experienced in the MERN stack, designing RESTful APIs and building full-stack applications. Comfortable working with JavaScript, React, Node.js, MongoDB, Git, GitHub, and tools like Postman while writing clean, structured code. I’ve also worked with deployment platforms such as Render and Vercel to host and manage web applications.
+---
 
-Recently, I’ve been exploring the use of AI tools in the development workflow and learning how AI can be integrated into modern web applications to improve productivity and build smarter solutions.
+## 🚀 What I've Built
 
-Currently, I am focused on:<br>
-• Data Structures & Algorithms<br>
-• Backend development with Node.js<br>
-• Cloud and DevOps fundamentals<br>
-• Exploring AI-assisted development and AI integrations in web applications
+### [API Sentinel](https://github.com/JAHNAVI251203/ai-api-analytics-platform) — AI-Powered API Monitoring Platform
+> Node.js · TypeScript · Express · PostgreSQL · Redis · BullMQ · React · Socket.IO · Gemini AI · Docker · Railway · Vercel
 
-Actively seeking opportunities where I can continue learning, build impactful software, and contribute to real-world engineering problems.
+- ~60% reduction in redundant AI API calls via Redis TTL caching
+- Sub-second real-time dashboard refresh across 1,000+ log entries via WebSocket streams
+- BullMQ job queue for non-blocking background alert processing
+- Gemini + OpenRouter powered error analysis with root-cause summaries
+- Fully containerized with Docker, deployed on Railway + Vercel
 
-<!--
-**JAHNAVI251203/JAHNAVI251203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔗 [Live Demo](https://ai-api-analytics-dashboard.vercel.app/)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [ClickCart](https://github.com/JAHNAVI251203/ClickCart) — Full-Stack E-Commerce Platform
+> React · Node.js · Express · MongoDB · JWT · bcrypt · Razorpay · Vercel · Render
+
+- 100% route protection via role-based JWT middleware
+- Razorpay payment gateway with server-side signature verification
+- Unified admin dashboard for inventory, uploads, and order management
+- Scalable MongoDB schema design with cross-collection references
+
+🔗 [Live Demo](https://clickcart-store.vercel.app)
+
+---
+
+## 🛠️ Stack
+
+| Layer | Technologies |
+|---|---|
+| **Frontend** | React.js, TypeScript, HTML5, CSS3, Recharts, Socket.IO Client |
+| **Backend** | Node.js, Express.js, REST APIs, WebSockets, BullMQ, Redis, JWT |
+| **Databases** | PostgreSQL, MongoDB, Mongoose |
+| **DevOps & Cloud
+** | Docker, Railway, Vercel, Render, MongoDB Atlas |
+| **AI** | Google Gemini API, OpenRouter API |
+| **Tools** | Git, GitHub, Postman |
+
+---
+
+## 📬 Let's connect
+
+- 💼 [LinkedIn](https://linkedin.com/in/jahnavisatish)
+- 📧 jahnavi.satish2003@gmail.com
+- 📍 Bengaluru, India · Open to full-stack, backend, and frontend roles
