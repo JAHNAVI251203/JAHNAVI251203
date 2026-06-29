@@ -38,8 +38,7 @@ Full Stack Developer building production-ready web applications with React, Type
 | **Frontend** | React.js, TypeScript, HTML5, CSS3, Recharts, Socket.IO Client |
 | **Backend** | Node.js, Express.js, REST APIs, WebSockets, BullMQ, Redis, JWT |
 | **Databases** | PostgreSQL, MongoDB, Mongoose |
-| **DevOps & Cloud
-** | Docker, Railway, Vercel, Render, MongoDB Atlas |
+| **DevOps & Cloud** | Docker, Railway, Vercel, Render, MongoDB Atlas |
 | **AI** | Google Gemini API, OpenRouter API |
 | **Tools** | Git, GitHub, Postman |
 
